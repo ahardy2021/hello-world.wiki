@@ -1,3 +1,0 @@
-sample content
-
-edited content
